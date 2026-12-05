@@ -1,0 +1,21 @@
+name: Bug report
+description: Report a reproducible issue in the financial workspace.
+labels: [bug]
+body:
+  - type: textarea
+    id: behaviour
+    attributes:
+      label: What happened?
+      description: Include the expected behaviour, actual behaviour, and steps to reproduce.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and device
+      placeholder: Chrome on Windows, Safari on iPhone…
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or diagnostics
+      description: Use sample data only. Do not include credentials or real financial information.
