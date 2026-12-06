@@ -6,7 +6,7 @@ import {
   ShieldCheck,
   Layers,
   Sparkles,
-  Github,
+  CodeXml,
   Check,
 } from "lucide-react";
 import { Logo } from "@/components/ui";
@@ -240,7 +240,7 @@ export default function Platform() {
         <Logo />
         <p>A financial-sector app. Designed for perspective.</p>
         <a href="https://github.com/AndrewClements84/aurelium" target="_blank" rel="noreferrer">
-          <Github size={17} />
+          <CodeXml size={17} />
           View the source
         </a>
         <span>Illustrative demo · No live banking connection</span>

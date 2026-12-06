@@ -42,6 +42,14 @@ npm start
 
 Visit `/aurelium/`. The preview server binds to loopback and is intended for local verification; use a proper static host or the container for deployment.
 
+## Protected main branch
+
+Changes to `main` must go through a pull request with a successful **Verify application** check supplied by GitHub Actions. Branches must be up to date, review conversations must be resolved, and merges must preserve linear history. Force pushes and branch deletion are disabled, and the rules apply to administrators too.
+
+The repository has no mandatory external approval count, so its sole maintainer can merge their own tested pull requests. Squash merging is supported. The deployment job is not a required PR check because it runs only after merging to `main`.
+
+Dependabot checks npm packages and GitHub Actions monthly. Its pull requests are proposals and do not deploy automatically. Review and test updates before merging. Node type-definition major upgrades are excluded while the runtime remains Node 22; reassess that constraint together with `.nvmrc`, the container runtime and CI when upgrading Node.
+
 ## Rollback
 
 Revert the relevant source commit on `main` and allow the same validation and deployment workflow to run. Previous successful Pages deployments and their source commits remain visible in the repository deployment history. Browser-saved demo state is versioned independently of deploys; bump the persistence version if a future change is incompatible.
