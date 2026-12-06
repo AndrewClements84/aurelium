@@ -5,6 +5,11 @@ updates:
     schedule:
       interval: monthly
     open-pull-requests-limit: 5
+    # Node API types must track the Node 22 runtime in .nvmrc and Dockerfile.
+    # Revisit this rule as part of an intentional runtime upgrade.
+    ignore:
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
     groups:
       development-tools:
         dependency-type: development
